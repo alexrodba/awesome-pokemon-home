@@ -120,6 +120,7 @@ No. It's the only National Dex in HOME that currently **can't** be finished, bec
 - [Pokémon GO](https://pokemongolive.com/) - Mobile game compatible with Pokémon HOME.
 - [List of Pokémon by National Pokédex number](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_National_Pok%C3%A9dex_number) - Handy checklist when building a living dex.
 - [Bulbapedia - Challenge (HOME)](https://bulbapedia.bulbagarden.net/wiki/Challenge_%28HOME%29) - Full list of HOME challenges and their requirements.
+-  [DexTypes](https://dextypes.com) – Free browser-based team builder and type matchup checker, no sign-up needed.
 
 ## Communities and forums
 
